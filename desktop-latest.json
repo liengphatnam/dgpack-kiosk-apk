@@ -1,15 +1,15 @@
 {
-    "version":  "1.7.0",
+    "version":  "1.7.1",
     "files":  {
                   "win-x64":  {
-                                  "url":  "https://github.com/liengphatnam/dgpack-kiosk-apk/releases/download/desktop-v1.7.0/dgpack-kiosk-app-1.7.0-win-x64.zip",
-                                  "sha256":  "089c661160b11b0658c2d644d3bb3938e681abc89a7812ca822b493b976a4114",
-                                  "sizeBytes":  46556439
+                                  "url":  "https://github.com/liengphatnam/dgpack-kiosk-apk/releases/download/desktop-v1.7.1/dgpack-kiosk-app-1.7.1-win-x64.zip",
+                                  "sha256":  "9232770ed267422670cfd66d4e17d70e3b0c3905ec99dd29fb97365a378a3f13",
+                                  "sizeBytes":  46546308
                               },
                   "linux-x64":  {
-                                    "url":  "https://github.com/liengphatnam/dgpack-kiosk-apk/releases/download/desktop-v1.7.0/dgpack-kiosk-app-1.7.0-linux-x64.tar.gz",
-                                    "sha256":  "e6cf665cdd6a58733ed18b848862026a57a4228dab9def1b6cc0fed69a4dd478",
-                                    "sizeBytes":  44513784
+                                    "url":  "https://github.com/liengphatnam/dgpack-kiosk-apk/releases/download/desktop-v1.7.1/dgpack-kiosk-app-1.7.1-linux-x64.tar.gz",
+                                    "sha256":  "594a21f7637e307e8f976081ed563eb9d074aff90ede7df0cb583f38a1d78476",
+                                    "sizeBytes":  44502682
                                 }
               }
 }
