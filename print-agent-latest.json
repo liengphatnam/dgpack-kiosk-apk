@@ -1,0 +1,10 @@
+{
+    "version":  "1.1.0",
+    "files":  {
+                  "linux-x64":  {
+                                    "url":  "https://github.com/liengphatnam/dgpack-kiosk-apk/releases/download/print-agent-v1.1.0/dgpack-print-agent-1.1.0-linux-x64.tar.gz",
+                                    "sha256":  "31908d854ec1aed8c29f87dd49f15a7964974d84ec6a390d18b54d3e64b6fcd3",
+                                    "sizeBytes":  36156809
+                                }
+              }
+}
